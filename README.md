@@ -11,7 +11,7 @@ I don't write the code. I set the direction, and a team of agents ships it.
 | --- | --- |
 | **175K+** | subscribers across 20+ local newsletters I own |
 | **135K+** | total podcast views and listens (YouTube, Spotify and Apple) |
-| **1.85K** | YouTube subscribers |
+| **1,850** | YouTube subscribers |
 | **226** | YouTube videos |
 | **50K** | new subscribers who went through greetform in its first 7 months |
 | **300K+** | survey answers collected by greetform for 58 publications |

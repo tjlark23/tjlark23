@@ -46,7 +46,7 @@ Add it to Claude and ask things like:
 - "What did guests say about running dinner club events?"
 - "Find every revenue number a guest shared."
 
-**Connect it:** [localmediahq.com/mcp](https://localmediahq.com/mcp)
+**Connect it:** [localmediahq.com/mcp](https://localmediahq.com/mcp)<br>
 **Watch it:** [youtube.com/@localmediahq](https://www.youtube.com/@localmediahq)
 
 ---
@@ -56,52 +56,52 @@ Add it to Claude and ask things like:
 One codebase that runs every local media site we launch.
 A new city is added as data and settings, never as a copy of the code.
 
-**News sites**
+**News sites**<br>
 Articles, sections, bylines and editions for every town a brand covers.
 
-**Scout**
+**Scout**<br>
 Watches each market's sources on a schedule: news feeds, event calendars, funeral homes and pet shelters.
 
-**Business directory**
+**Business directory**<br>
 Every local business, with claims, paid Pro listings and Stripe billing.
 
-**Business owner interviews**
+**Business owner interviews**<br>
 Owners answer a short interview form, and AI turns it into a feature story.
 
-**Restaurants**
+**Restaurants**<br>
 Restaurant Radar keeps ratings, hours and open or closed status current from Google.
 
-**Real estate**
+**Real estate**<br>
 Featured homes pulled in every week from Redfin and Realtor.ca.
 
-**Pets**
+**Pets**<br>
 Adoptable pets pulled straight from local shelters.
 
-**Obituaries**
+**Obituaries**<br>
 Local obituaries gathered from funeral homes and drafted for review.
 
-**Events**
+**Events**<br>
 Local event calendars, plus a form anyone can use to submit one.
 
-**Jobs**
+**Jobs**<br>
 A local job board with imported listings matched to local businesses.
 
-**Deals**
+**Deals**<br>
 Reader deals from local businesses.
 
-**AI writers and editor**
+**AI writers and editor**<br>
 Writer agents draft stories and newsletter sections in each brand's voice. An editor agent scores them before a person approves.
 
-**Newsletter builder**
+**Newsletter builder**<br>
 Builds full issues and sends through Amazon SES, or pushes drafts to beehiiv and ActiveCampaign.
 
-**Social media**
+**Social media**<br>
 Carousels, graphics and short videos made from the same local content.
 
-**Lead tracking**
+**Lead tracking**<br>
 Hot leads and deals for selling ads to local businesses.
 
-**MCP and API**
+**MCP and API**<br>
 77 tools, so one AI connection can run a whole workspace of brands.
 
 **By the numbers:** 760K+ lines of TypeScript · 296 pages · 281 API routes · 1,400+ test files · 2,494 pull requests in 7 months

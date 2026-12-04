@@ -10,54 +10,112 @@ I don't write the code. I set the direction, and a team of agents ships it.
 | | |
 | --- | --- |
 | **175K+** | subscribers across 20+ local newsletters I own |
+| **135K+** | total podcast views and listens (YouTube, Spotify and Apple) |
+| **1.85K** | YouTube subscribers |
+| **226** | YouTube videos |
 | **50K** | new subscribers who went through greetform in its first 7 months |
 | **300K+** | survey answers collected by greetform for 58 publications |
-| **3,285** | commits to local media HQ Platform since April 2026, built by AI agents |
+| **38,884** | GitHub contributions in 2026 across all my repos |
+| **3,285** | commits to one product alone (local media HQ Platform) since April 2026 |
 | **46** | websites and brands running on that one codebase |
-| **226** | videos on the local media HQ YouTube channel, 1.85K subscribers |
 | **$9M** | insurance agency I built before any of this |
 
 ---
 
-## What I'm building
+## Built for AI from day one
 
-### [local media HQ](https://localmediahq.com)
-Software, services and media for people building local media companies.
-The bet: in an internet full of AI content, local media becomes the layer people trust.
+Everything I ship can be run by an AI agent, not just a person clicking around.
 
-### [greetform](https://greetform.com)
-Turns a new subscriber into real data right after they sign up.
-A short survey, targeted offers and a link page, synced to beehiiv, ActiveCampaign and Mailchimp.
-Used by newsrooms like MinnPost, Spotlight PA, Voice of OC and Johnson County Post.
-Free to start.
-
-### [The local media HQ Podcast](https://www.youtube.com/@localmediahq)
-Nearly 90 episodes with the people building local media.
-Guests include operators doing six figures in small towns, plus beehiiv, SparkLoop and Inbox Collective.
-The whole archive is a [free MCP server](https://localmediahq.com/mcp) you can plug into Claude.
+| Product | AI access |
+| --- | --- |
+| **local media HQ Podcast** | Free public MCP server. Plug it into Claude and ask nearly 90 episodes of local media advice anything. |
+| **local media HQ Platform** | 77-tool MCP server with OAuth sign-in, plus a full API. Submitted to Anthropic's Claude connector directory (in review). |
+| **greetform** | MCP server, API keys and webhooks. Claude can build, publish and report on a whole survey for you. |
 
 ---
 
-## For the tech people: local media HQ Platform
+## The local media HQ Podcast, inside Claude
 
-One multi-tenant codebase that runs every site we launch.
-A new market is added as rows and config, never as a fork.
+Nearly 90 episodes with the people building local media.
+Guests include operators doing six figures in small towns, plus beehiiv, SparkLoop and Inbox Collective.
 
-**What it does**
-- Full local news sites: articles, directory, events, jobs, deals, obituaries and featured homes
-- Newsletter builder that sends through Amazon SES, or pushes drafts to beehiiv and ActiveCampaign
-- AI writer agents that turn sources and "beats" into drafts, checked before anything goes live
-- Business claims, paid Pro listings and Stripe billing
-- Lead tracking for selling ads to local businesses
-- A 77-tool MCP server, so one AI connection can run a whole workspace of brands
+The whole archive is a **free MCP server**. No login, no API key.
+Add it to Claude and ask things like:
 
-**By the numbers**
-- 760K+ lines of TypeScript
-- 296 pages and 281 API routes
-- 1,400+ test files (Vitest and Playwright)
-- 2,494 pull requests in 7 months
+- "How do small local newsletters sell their first sponsor?"
+- "What did guests say about running dinner club events?"
+- "Find every revenue number a guest shared."
 
-**Stack:** Next.js, TypeScript, Supabase (Postgres), Vercel, Cloudflare, Amazon SES, Stripe, Sentry, Claude
+**Connect it:** [localmediahq.com/mcp](https://localmediahq.com/mcp)
+**Watch it:** [youtube.com/@localmediahq](https://www.youtube.com/@localmediahq)
+
+---
+
+## local media HQ Platform
+
+One codebase that runs every local media site we launch.
+A new city is added as data and settings, never as a copy of the code.
+
+**News sites**
+Articles, sections, bylines and editions for every town a brand covers.
+
+**Scout**
+Watches each market's sources on a schedule: news feeds, event calendars, funeral homes and pet shelters.
+
+**Business directory**
+Every local business, with claims, paid Pro listings and Stripe billing.
+
+**Business owner interviews**
+Owners answer a short interview form, and AI turns it into a feature story.
+
+**Restaurants**
+Restaurant Radar keeps ratings, hours and open or closed status current from Google.
+
+**Real estate**
+Featured homes pulled in every week from Redfin and Realtor.ca.
+
+**Pets**
+Adoptable pets pulled straight from local shelters.
+
+**Obituaries**
+Local obituaries gathered from funeral homes and drafted for review.
+
+**Events**
+Local event calendars, plus a form anyone can use to submit one.
+
+**Jobs**
+A local job board with imported listings matched to local businesses.
+
+**Deals**
+Reader deals from local businesses.
+
+**AI writers and editor**
+Writer agents draft stories and newsletter sections in each brand's voice. An editor agent scores them before a person approves.
+
+**Newsletter builder**
+Builds full issues and sends through Amazon SES, or pushes drafts to beehiiv and ActiveCampaign.
+
+**Social media**
+Carousels, graphics and short videos made from the same local content.
+
+**Lead tracking**
+Hot leads and deals for selling ads to local businesses.
+
+**MCP and API**
+77 tools, so one AI connection can run a whole workspace of brands.
+
+**By the numbers:** 760K+ lines of TypeScript · 296 pages · 281 API routes · 1,400+ test files · 2,494 pull requests in 7 months
+
+**Stack:** Next.js, TypeScript, Payload, Supabase (Postgres), Vercel, Cloudflare, Amazon SES, Stripe, Sentry, Claude
+
+---
+
+## greetform
+
+Turns a new subscriber into real data right after they sign up.
+A short survey, targeted offers and a link page, synced to beehiiv, ActiveCampaign and Mailchimp.
+Used by newsrooms like MinnPost, Spotlight PA, Voice of OC and Johnson County Post.
+Free to start at [greetform.com](https://greetform.com).
 
 ---
 
@@ -66,6 +124,7 @@ A new market is added as rows and config, never as a fork.
 - Built a $9M insurance agency with a 15-person team.
 - Launched Leander Scoop and Round Rock Scoop in my own backyard, then grew them into a multi-city network.
 - Co-founded an early white-label AI platform for business coaches.
+- Now running [local media HQ](https://localmediahq.com): software, services and media for local media companies.
 
 ---
 

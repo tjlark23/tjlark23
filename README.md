@@ -16,7 +16,7 @@ I don't write the code. I set the direction, and a team of agents ships it.
 | **50K** | new subscribers who went through greetform in its first 7 months |
 | **300K+** | survey answers collected by greetform for 58 publications |
 | **38,884** | GitHub contributions in 2026 across all my repos |
-| **3,285** | commits to one product alone (local media HQ Platform) since April 2026 |
+| **3,285** | commits to one product alone (local media HQ \| Platform) since April 2026 |
 | **46** | websites and brands running on that one codebase |
 | **$9M** | insurance agency I built before any of this |
 
@@ -28,18 +28,18 @@ Everything I ship can be run by an AI agent, not just a person clicking around.
 
 | Product | AI access |
 | --- | --- |
-| **local media HQ Podcast** | Free public MCP server. Plug it into Claude and ask nearly 90 episodes of local media advice anything. |
-| **local media HQ Platform** | 77-tool MCP server with OAuth sign-in, plus a full API. Submitted to Anthropic's Claude connector directory (in review). |
+| **local media HQ Podcast** | Free MCP server. Plug it into Claude and ask 90+ episodes of local media advice anything. |
+| **local media HQ \| Platform** | 77-tool MCP server with OAuth sign-in, plus a full API. Submitted to Anthropic's Claude connector directory (in review). |
 | **greetform** | MCP server, API keys and webhooks. Claude can build, publish and report on a whole survey for you. |
 
 ---
 
 ## The local media HQ Podcast, inside Claude
 
-Nearly 90 episodes with the people building local media.
+90+ episodes with the people building local media.
 Guests include operators doing six figures in small towns, plus beehiiv, SparkLoop and Inbox Collective.
 
-The whole archive is a **free MCP server**. No login, no API key.
+The whole archive is a **free MCP server**. Enter your email and we send your personal link.
 Add it to Claude and ask things like:
 
 - "How do small local newsletters sell their first sponsor?"
@@ -51,7 +51,7 @@ Add it to Claude and ask things like:
 
 ---
 
-## local media HQ Platform
+## local media HQ | Platform
 
 One codebase that runs every local media site we launch.
 A new city is added as data and settings, never as a copy of the code.
@@ -114,7 +114,7 @@ Hot leads and deals for selling ads to local businesses.
 
 Turns a new subscriber into real data right after they sign up.
 A short survey, targeted offers and a link page, synced to beehiiv, ActiveCampaign and Mailchimp.
-Used by newsrooms like MinnPost, Spotlight PA, Voice of OC and Johnson County Post.
+Used by newsrooms like Spotlight PA, Voice of OC and Johnson County Post.
 Free to start at [greetform.com](https://greetform.com).
 
 ---
